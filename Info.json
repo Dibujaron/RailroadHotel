@@ -1,0 +1,14 @@
+{
+    "identifier": "dibujaron/railroad-hotel",
+    "version": "0.1.0",
+    "name": "Railroad Hotel",
+    "author": "dibujaron",
+    "description": "Longer passenger trips for big maps. A map can set how long passengers last (the game's is 4 hours) and name stations with a railroad hotel: travellers who change trains there stay overnight for the next day's train, and riders passing through get a meal stop that buys them more time. Does nothing on maps that don't use it.",
+    "license": "MIT",
+    "assemblies": [ "RailroadHotel.dll" ],
+    "dependencies": {
+        "required": [
+            "rr/game >=0.6.3"
+        ]
+    }
+}

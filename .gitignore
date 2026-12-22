@@ -1,0 +1,7 @@
+bin/
+obj/
+build/
+Paths.user
+*.user
+.vs/
+RailroadHotel-*.zip
